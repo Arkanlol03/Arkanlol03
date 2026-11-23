@@ -1,0 +1,4 @@
+lab/data/*.csv
+__pycache__/
+*.pyc
+lab/strategies/*/results/*.npy
